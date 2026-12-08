@@ -1,499 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>EmConShortDrama | Official Storytelling Platform</title>
-
-<meta name="description" content="EmConShortDrama is a storytelling platform featuring original short dramas and true-to-life stories.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>EmConShortDrama | Official Website</title>
+<meta name="description" content="Official home of EmConShortDrama — original short dramas and meaningful stories.">
 <style>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #101010;
-  color: #fff;
-  line-height: 1.7;
-}
-
-header {
-  background: #090909;
-  padding: 20px 8%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-  border-bottom: 1px solid #292929;
-}
-
-.logo {
-  font-size: 24px;
-  font-weight: bold;
-  color: #d6ad60;
-  letter-spacing: 1px;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
-}
-
-nav a {
-  color: #ddd;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #d6ad60;
-}
-
-.hero {
-  min-height: 520px;
-  padding: 100px 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  background:
-    linear-gradient(90deg, #090909 15%, #15120d 75%, #211a10);
-}
-
-.hero-label {
-  color: #d6ad60;
-  letter-spacing: 4px;
-  font-size: 12px;
-  margin-bottom: 18px;
-}
-
-.hero h1 {
-  font-size: clamp(38px, 6vw, 65px);
-  line-height: 1.15;
-  max-width: 750px;
-  margin-bottom: 20px;
-}
-
-.hero h1 span {
-  color: #d6ad60;
-}
-
-.hero p {
-  color: #bbb;
-  max-width: 600px;
-  margin-bottom: 28px;
-}
-
-.button {
-  display: inline-block;
-  background: #d6ad60;
-  color: #111;
-  text-decoration: none;
-  padding: 13px 25px;
-  border-radius: 4px;
-  font-weight: bold;
-  width: fit-content;
-}
-
-.button:hover {
-  background: #edc979;
-}
-
-section {
-  padding: 75px 8%;
-}
-
-.section-heading {
-  margin-bottom: 35px;
-}
-
-.section-heading h2 {
-  color: #d6ad60;
-  font-size: 30px;
-  margin-bottom: 8px;
-}
-
-.section-heading p {
-  color: #999;
-  font-size: 14px;
-}
-
-.story-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 24px;
-}
-
-.story-card {
-  background: #1b1b1b;
-  border: 1px solid #333;
-  border-radius: 7px;
-  overflow: hidden;
-  transition: 0.3s;
-}
-
-.story-card:hover {
-  transform: translateY(-5px);
-  border-color: #d6ad60;
-}
-
-.story-cover {
-  height: 190px;
-  background: linear-gradient(135deg, #332817, #111);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #d6ad60;
-  font-size: 40px;
-  font-weight: bold;
-}
-
-.story-content {
-  padding: 22px;
-}
-
-.story-type {
-  color: #d6ad60;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-
-.story-content h3 {
-  margin: 10px 0;
-  font-size: 20px;
-}
-
-.story-content p {
-  color: #aaa;
-  font-size: 14px;
-  margin-bottom: 16px;
-}
-
-.story-link {
-  color: #d6ad60;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 14px;
-}
-
-.episodes {
-  background: #181818;
-}
-
-.episode-box {
-  padding: 28px;
-  background: #222;
-  border-left: 3px solid #d6ad60;
-  border-radius: 5px;
-}
-
-.episode-box h3 {
-  color: #d6ad60;
-  margin-bottom: 10px;
-}
-
-.episode-box p {
-  color: #bbb;
-}
-
-.about p {
-  color: #bbb;
-  max-width: 800px;
-}
-
-.creator {
-  background: #181818;
-}
-
-.creator-card {
-  border: 1px solid #3a3328;
-  border-radius: 7px;
-  padding: 30px;
-  max-width: 650px;
-}
-
-.creator-card h3 {
-  color: #d6ad60;
-  font-size: 24px;
-  margin-bottom: 8px;
-}
-
-.creator-card p {
-  color: #bbb;
-}
-
-.contact {
-  text-align: center;
-}
-
-.contact p {
-  color: #aaa;
-  margin-bottom: 20px;
-}
-
-footer {
-  background: #080808;
-  text-align: center;
-  padding: 28px 15px;
-  color: #888;
-  font-size: 13px;
-}
-
-footer span {
-  color: #d6ad60;
-}
-
-@media (max-width: 600px) {
-  header {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  nav {
-    gap: 12px;
-  }
-
-  .hero {
-    min-height: 430px;
-    padding: 75px 8%;
-  }
-
-  section {
-    padding: 55px 8%;
-  }
-}
+:root{--gold:#d6ad60;--bg:#090909;--panel:#171717;--muted:#aaa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#090909f5;border-bottom:1px solid #302719}
+.nav{max-width:1150px;margin:auto;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{color:var(--gold);font-size:20px;font-weight:900;letter-spacing:1px}
+nav{display:flex;gap:15px;flex-wrap:wrap}
+nav a{font-size:13px;color:#ddd}nav a:hover{color:var(--gold)}
+.hero{min-height:510px;display:flex;align-items:center;padding:65px max(7%,calc((100% - 1100px)/2));background:linear-gradient(90deg,#090909 5%,#090909d9 55%,#09090955),url('https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}.eyebrow,.tag{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(40px,7vw,68px);line-height:1.05;margin:17px 0}
+h1 span,h2 span{color:var(--gold)}
+.hero p,.about-text{color:#ccc;line-height:1.8}
+.btn{display:inline-block;padding:14px 22px;margin:10px 8px 0 0;background:var(--gold);color:#111;border:0;border-radius:3px;font-weight:bold;cursor:pointer}
+.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+section{max-width:1150px;margin:auto;padding:62px 20px;scroll-margin-top:75px}
+.heading{margin-bottom:27px}.heading h2{font-size:30px;margin:0 0 9px}.heading p{color:var(--muted);margin:0}
+.line{width:55px;height:3px;background:var(--gold);margin-top:15px}
+.featured{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+.featured img{width:100%;max-height:370px;min-height:230px;object-fit:cover;border-radius:5px;background:#222}
+.featured h3{font-size:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid #292929;border-radius:5px;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#222}
+.info{padding:16px}.info h3{margin:9px 0}.info p{color:#aaa;font-size:13px;line-height:1.6}
+.watch{width:100%;padding:12px;background:var(--gold);border:0;color:#111;font-weight:bold;cursor:pointer}
+.watch:disabled{opacity:.55;cursor:not-allowed}
+.note,.about-box{background:var(--panel);padding:23px;border-left:3px solid var(--gold);color:#bbb;line-height:1.8}
+.band{background:#111;max-width:none}.inner{max-width:1110px;margin:auto}
+.contact{display:flex;gap:12px;flex-wrap:wrap}.contact a{border:1px solid var(--gold);color:var(--gold);padding:12px 16px}
+footer{text-align:center;background:#050505;border-top:1px solid #302719;color:#888;padding:28px 15px;font-size:13px}footer strong{color:var(--gold)}
+.modal{display:none;position:fixed;inset:0;z-index:30;background:#000f;padding:18px;align-items:center;justify-content:center}
+.modal.open{display:flex}.modal-box{width:min(900px,100%);background:#151515;padding:16px;border:1px solid #66502b}
+.modal-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.close{background:transparent;color:#fff;border:1px solid #888;padding:9px 12px;cursor:pointer}
+#videoFrame{width:100%;aspect-ratio:16/9;border:0;background:#000}
+#playerMessage{font-size:13px;color:#bbb;line-height:1.6}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}.hero{min-height:440px;padding:55px 22px}.featured{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.info{padding:12px}}
+@media(max-width:440px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="logo">EmConShortDrama</div>
-
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#stories">True Stories</a>
-    <a href="#episodes">Episodes</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
+<header><div class="nav">
+<a class="logo" href="#home">EMCONSHORTDRAMA</a>
+<nav><a href="#home">Home</a><a href="#featured">Featured</a><a href="#episodes">Episodes</a><a href="#stories">True Stories</a><a href="#about">About</a><a href="#creator">Creator</a><a href="#contact">Contact</a></nav>
+</div></header>
 <main>
+<section class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">OFFICIAL WEBSITE</div>
+<h1>Stories That <span>Touch</span> The Heart.</h1>
+<p>Welcome to EmConShortDrama — a home for emotional short dramas, meaningful stories and unforgettable moments.</p>
+<a class="btn" href="#episodes">EXPLORE EPISODES</a><a class="btn outline" href="#about">ABOUT US</a>
+</div></section>
 
-<div class="hero" id="home">
-  <div class="hero-label">OFFICIAL STORYTELLING PLATFORM</div>
+<section id="featured"><div class="heading"><h2>Featured <span>Drama</span></h2><p>Discover our latest featured project.</p><div class="line"></div></div>
+<div class="featured">
+<img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=80" alt="Featured drama artwork">
+<div><div class="tag">FEATURED PROJECT</div><h3>EmConShortDrama Original</h3><p class="about-text">Every story has a beginning. Every emotion has a meaning. Discover original stories from EmConShortDrama.</p><a class="btn" href="#episodes">VIEW EPISODES</a></div>
+</div></section>
 
-  <h1>
-    Every Story Has a Voice.
-    <span>Every Emotion Has a Story.</span>
-  </h1>
-
-  <p>
-    Welcome to EmConShortDrama, a storytelling platform
-    dedicated to sharing meaningful stories, real-life
-    experiences, and original short drama concepts.
-  </p>
-
-  <a href="#stories" class="button">Explore Our Stories</a>
-</div>
-
-<section id="stories">
-  <div class="section-heading">
-    <h2>True Stories</h2>
-    <p>Real-life inspired stories with meaningful messages.</p>
-  </div>
-
-  <div class="story-grid">
-
-    <div class="story-card">
-      <div class="story-cover">01</div>
-      <div class="story-content">
-        <span class="story-type">Life Story</span>
-        <h3>A Journey Worth Telling</h3>
-        <p>
-          Some journeys are difficult, but every experience
-          can teach us something meaningful.
-        </p>
-        <a href="#contact" class="story-link">Coming Soon</a>
-      </div>
-    </div>
-
-    <div class="story-card">
-      <div class="story-cover">02</div>
-      <div class="story-content">
-        <span class="story-type">Family Story</span>
-        <h3>Behind Every Silence</h3>
-        <p>
-          A story about understanding, family connections,
-          and the importance of listening.
-        </p>
-        <a href="#contact" class="story-link">Coming Soon</a>
-      </div>
-    </div>
-
-    <div class="story-card">
-      <div class="story-cover">03</div>
-      <div class="story-content">
-        <span class="story-type">Inspirational Story</span>
-        <h3>The Strength to Continue</h3>
-        <p>
-          A reminder that challenges can become lessons
-          and new beginnings.
-        </p>
-        <a href="#contact" class="story-link">Coming Soon</a>
-      </div>
-    </div>
-
-  </div>
+<section id="episodes"><div class="heading"><h2>Short Drama <span>Episodes</span></h2><p>Explore the EmConShortDrama episode library.</p><div class="line"></div></div>
+<div class="grid" id="episodeGrid"></div>
+<p class="note">New episodes will appear here as they are added. Video playback will be enabled after each episode's Bunny Stream embed URL is configured.</p>
 </section>
 
-<!-- EPISODE LIBRARY -->
-<section class="episodes" id="episode-library">
+<div class="band" id="stories"><section class="inner"><div class="heading"><h2>True <span>Stories</span></h2><p>Real emotions. Meaningful experiences. Stories worth sharing.</p><div class="line"></div></div>
+<div class="about-box"><h3>Stories Inspired by Life</h3><p>This section is dedicated to true stories and meaningful experiences. More stories will be published soon.</p></div></section></div>
 
-  <div class="section-heading">
-    <h2>Episode Library</h2>
-    <p>Explore the EmConShortDrama collection.</p>
-  </div>
+<section id="about"><div class="heading"><h2>About <span>EmConShortDrama</span></h2><div class="line"></div></div>
+<div class="about-box">EmConShortDrama is an independent short drama platform created to share stories, emotions and creative storytelling. Our goal is to bring meaningful entertainment to viewers through original short dramas.</div></section>
 
-  <div class="story-grid">
+<div class="band" id="creator"><section class="inner"><div class="heading"><h2>Meet the <span>Creator</span></h2><div class="line"></div></div>
+<div class="about-box"><h3>Emelio Condalor</h3><p>Creator of EmConShortDrama. Thank you for supporting our stories and projects.</p></div></section></div>
 
-    <div class="story-card">
-      <div class="story-cover">EP 01</div>
-      <div class="story-content">
-        <span class="story-type">Short Drama</span>
-        <h3>Episode 01</h3>
-        <p>Our storytelling journey begins here.</p>
-        <span class="story-link">COMING SOON</span>
-      </div>
-    </div>
-
-    <div class="story-card">
-      <div class="story-cover">EP 02</div>
-      <div class="story-content">
-        <span class="story-type">Short Drama</span>
-        <h3>Episode 02</h3>
-        <p>Another story is waiting to be told.</p>
-        <span class="story-link">COMING SOON</span>
-      </div>
-    </div>
-
-    <div class="story-card">
-      <div class="story-cover">EP 03</div>
-      <div class="story-content">
-        <span class="story-type">Short Drama</span>
-        <h3>Episode 03</h3>
-        <p>Discover another meaningful story.</p>
-        <span class="story-link">COMING SOON</span>
-      </div>
-    </div>
-
-<div class="story-card">
-  <div class="story-cover">EP 26</div>
-  <div class="story-content">
-    <span class="story-type">Latest Project</span>
-    <h3>Episode 26</h3>
-    <p>A new EmConShortDrama story is coming.</p>
-    <a href="#episode-26-details" class="story-link">
-      VIEW DETAILS
-    </a>
-  </div>
-</div>
-
-  </div>
-</section>
-
-<section class="episodes" id="episodes">
-  <div class="section-heading">
-    <h2>Short Drama Episodes</h2>
-    <p>Original drama concepts and upcoming video stories.</p>
-  </div>
-
-  <div class="episode-box">
-    <h3>Our First Stories Are Coming Soon</h3>
-    <p>
-      This section will feature original short drama episodes.
-      Visit again as EmConShortDrama grows and publishes
-      its first stories.
-    </p>
-  </div>
-</section>
-<section class="episodes" id="episode-26-details">
-  <div class="section-heading">
-    <h2>Episode 26</h2>
-    <p>Latest EmConShortDrama Project</p>
-  </div>
-
-  <div class="episode-box">
-    <h3>Coming Soon</h3>
-    <p>The story and video for Episode 26 will be published here.</p>
-  </div>
-</section>
-<section class="about" id="about">
-  <div class="section-heading">
-    <h2>About EmConShortDrama</h2>
-  </div>
-
-  <p>
-    EmConShortDrama is an independent storytelling platform
-    created to share original short dramas and true-to-life
-    experiences. Its purpose is to give meaningful stories
-    a place to be read, appreciated, and eventually brought
-    to life through short drama presentations.
-  </p>
-</section>
-
-<section class="creator">
-  <div class="section-heading">
-    <h2>Meet the Creator</h2>
-    <p>The person behind EmConShortDrama.</p>
-  </div>
-
-  <div class="creator-card">
-    <h3>Emelio Condalor</h3>
-    <p>Founder, Creator & Storyteller</p>
-    <p>
-      Building a platform where meaningful stories
-      can reach and inspire people.
-    </p>
-  </div>
-</section>
-
-<section class="contact" id="contact">
-  <div class="section-heading">
-    <h2>Contact EmConShortDrama</h2>
-    <p>For questions and platform inquiries.</p>
-  </div>
-
-  <p>Email: barridoemil@gmail.com</p>
-
-  <a href="mailto:barridoemil@gmail.com?subject=EmConShortDrama%20Inquiry"
-     class="button">
-    Contact Us
-  </a>
-</section>
-
+<section id="contact"><div class="heading"><h2>Get in <span>Touch</span></h2><p>For questions, collaborations and inquiries.</p><div class="line"></div></div>
+<div class="about-box"><p>Email: <a style="color:var(--gold)" href="mailto:barridoemil@gmail.com">barridoemil@gmail.com</a></p><p>Follow EmConShortDrama for future releases and updates.</p></div></section>
 </main>
+<footer><strong>EMCONSHORTDRAMA</strong><p>© <span id="year"></span> EmConShortDrama. All Rights Reserved.</p><p>Official Website</p></footer>
 
-<footer>
-  © 2026 EmConShortDrama. All Rights Reserved.
-  <br>
-  Founded and Created by <span>Emelio Condalor</span>.
-  <br>
-  Independent Storytelling Platform.
-</footer>
+<div class="modal" id="playerModal" role="dialog" aria-modal="true" aria-label="Episode video player">
+<div class="modal-box"><div class="modal-top"><strong id="playerTitle">Watch Episode</strong><button class="close" onclick="closePlayer()">CLOSE ✕</button></div>
+<iframe id="videoFrame" src="" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen title="Drama video player"></iframe>
+<p id="playerMessage">The episode video will appear here after its Bunny Stream embed URL is added.</p>
+</div></div>
 
+<script>
+// EPISODE SETUP:
+// For each new episode, edit an item below.
+// "poster" = direct image URL.
+// "video" = Bunny Stream embed URL.
+// Leave video empty until the episode is ready.
+const episodes = [
+ {number:"EP 01",title:"Coming Soon",description:"The first EmConShortDrama episode.",poster:"",video:""},
+ {number:"EP 02",title:"Coming Soon",description:"A new story is coming.",poster:"",video:""},
+ {number:"EP 03",title:"Coming Soon",description:"Watch this space for our next release.",poster:"",video:""},
+ {number:"EP 26",title:"Coming Soon",description:"A new EmConShortDrama project.",poster:"",video:""}
+];
+
+function renderEpisodes(){
+ const grid=document.getElementById("episodeGrid");
+ grid.innerHTML="";
+ episodes.forEach(ep=>{
+  const card=document.createElement("article");card.className="card";
+  const img=document.createElement("img");
+  img.src=ep.poster||"https://placehold.co/700x440/171717/d6ad60?text=EMCONSHORTDRAMA";
+  img.alt=ep.title+" poster";
+  const info=document.createElement("div");info.className="info";
+  const tag=document.createElement("div");tag.className="tag";tag.textContent=ep.number;
+  const title=document.createElement("h3");title.textContent=ep.title;
+  const desc=document.createElement("p");desc.textContent=ep.description;
+  const btn=document.createElement("button");btn.className="watch";
+  btn.textContent=ep.video?"▶ WATCH EPISODE":"COMING SOON";
+  btn.disabled=!ep.video;
+  if(ep.video)btn.addEventListener("click",()=>openPlayer(ep.title,ep.video));
+  info.append(tag,title,desc,btn);card.append(img,info);grid.append(card);
+ });
+}
+function openPlayer(title,url){
+ document.getElementById("playerTitle").textContent=title;
+ document.getElementById("videoFrame").src=url;
+ document.getElementById("playerMessage").textContent="Now playing: "+title;
+ document.getElementById("playerModal").classList.add("open");
+ document.body.style.overflow="hidden";
+}
+function closePlayer(){
+ document.getElementById("videoFrame").src="";
+ document.getElementById("playerModal").classList.remove("open");
+ document.body.style.overflow="";
+}
+document.getElementById("playerModal").addEventListener("click",e=>{if(e.target.id==="playerModal")closePlayer()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closePlayer()});
+document.getElementById("year").textContent=new Date().getFullYear();
+renderEpisodes();
+</script>
 </body>
-</html>
+  </html>
