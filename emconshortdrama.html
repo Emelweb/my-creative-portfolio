@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EmConShortDrama | Official Storytelling Platform</title>
+
+<meta name="description" content="EmConShortDrama is a storytelling platform featuring original short dramas and true-to-life stories.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #101010;
+  color: #fff;
+  line-height: 1.7;
+}
+
+header {
+  background: #090909;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #d6ad60;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #d6ad60;
+}
+
+.hero {
+  min-height: 520px;
+  padding: 100px 8%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    linear-gradient(90deg, #090909 15%, #15120d 75%, #211a10);
+}
+
+.hero-label {
+  color: #d6ad60;
+  letter-spacing: 4px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.15;
+  max-width: 750px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #d6ad60;
+}
+
+.hero p {
+  color: #bbb;
+  max-width: 600px;
+  margin-bottom: 28px;
+}
+
+.button {
+  display: inline-block;
+  background: #d6ad60;
+  color: #111;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  width: fit-content;
+}
+
+.button:hover {
+  background: #edc979;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  margin-bottom: 35px;
+}
+
+.section-heading h2 {
+  color: #d6ad60;
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: #999;
+  font-size: 14px;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+.story-card {
+  background: #1b1b1b;
+  border: 1px solid #333;
+  border-radius: 7px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.story-card:hover {
+  transform: translateY(-5px);
+  border-color: #d6ad60;
+}
+
+.story-cover {
+  height: 190px;
+  background: linear-gradient(135deg, #332817, #111);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #d6ad60;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.story-content {
+  padding: 22px;
+}
+
+.story-type {
+  color: #d6ad60;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.story-content h3 {
+  margin: 10px 0;
+  font-size: 20px;
+}
+
+.story-content p {
+  color: #aaa;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.story-link {
+  color: #d6ad60;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.episodes {
+  background: #181818;
+}
+
+.episode-box {
+  padding: 28px;
+  background: #222;
+  border-left: 3px solid #d6ad60;
+  border-radius: 5px;
+}
+
+.episode-box h3 {
+  color: #d6ad60;
+  margin-bottom: 10px;
+}
+
+.episode-box p {
+  color: #bbb;
+}
+
+.about p {
+  color: #bbb;
+  max-width: 800px;
+}
+
+.creator {
+  background: #181818;
+}
+
+.creator-card {
+  border: 1px solid #3a3328;
+  border-radius: 7px;
+  padding: 30px;
+  max-width: 650px;
+}
+
+.creator-card h3 {
+  color: #d6ad60;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.creator-card p {
+  color: #bbb;
+}
+
+.contact {
+  text-align: center;
+}
+
+.contact p {
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #080808;
+  text-align: center;
+  padding: 28px 15px;
+  color: #888;
+  font-size: 13px;
+}
+
+footer span {
+  color: #d6ad60;
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 430px;
+    padding: 75px 8%;
+  }
+
+  section {
+    padding: 55px 8%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">EmConShortDrama</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#stories">True Stories</a>
+    <a href="#episodes">Episodes</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+  <div class="hero-label">OFFICIAL STORYTELLING PLATFORM</div>
+
+  <h1>
+    Every Story Has a Voice.
+    <span>Every Emotion Has a Story.</span>
+  </h1>
+
+  <p>
+    Welcome to EmConShortDrama, a storytelling platform
+    dedicated to sharing meaningful stories, real-life
+    experiences, and original short drama concepts.
+  </p>
+
+  <a href="#stories" class="button">Explore Our Stories</a>
+</div>
+
+<section id="stories">
+  <div class="section-heading">
+    <h2>True Stories</h2>
+    <p>Real-life inspired stories with meaningful messages.</p>
+  </div>
+
+  <div class="story-grid">
+
+    <div class="story-card">
+      <div class="story-cover">01</div>
+      <div class="story-content">
+        <span class="story-type">Life Story</span>
+        <h3>A Journey Worth Telling</h3>
+        <p>
+          Some journeys are difficult, but every experience
+          can teach us something meaningful.
+        </p>
+        <a href="#contact" class="story-link">Coming Soon</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-cover">02</div>
+      <div class="story-content">
+        <span class="story-type">Family Story</span>
+        <h3>Behind Every Silence</h3>
+        <p>
+          A story about understanding, family connections,
+          and the importance of listening.
+        </p>
+        <a href="#contact" class="story-link">Coming Soon</a>
+      </div>
+    </div>
+
+    <div class="story-card">
+      <div class="story-cover">03</div>
+      <div class="story-content">
+        <span class="story-type">Inspirational Story</span>
+        <h3>The Strength to Continue</h3>
+        <p>
+          A reminder that challenges can become lessons
+          and new beginnings.
+        </p>
+        <a href="#contact" class="story-link">Coming Soon</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="episodes" id="episodes">
+  <div class="section-heading">
+    <h2>Short Drama Episodes</h2>
+    <p>Original drama concepts and upcoming video stories.</p>
+  </div>
+
+  <div class="episode-box">
+    <h3>Our First Stories Are Coming Soon</h3>
+    <p>
+      This section will feature original short drama episodes.
+      Visit again as EmConShortDrama grows and publishes
+      its first stories.
+    </p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="section-heading">
+    <h2>About EmConShortDrama</h2>
+  </div>
+
+  <p>
+    EmConShortDrama is an independent storytelling platform
+    created to share original short dramas and true-to-life
+    experiences. Its purpose is to give meaningful stories
+    a place to be read, appreciated, and eventually brought
+    to life through short drama presentations.
+  </p>
+</section>
+
+<section class="creator">
+  <div class="section-heading">
+    <h2>Meet the Creator</h2>
+    <p>The person behind EmConShortDrama.</p>
+  </div>
+
+  <div class="creator-card">
+    <h3>Emelio Condalor</h3>
+    <p>Founder, Creator & Storyteller</p>
+    <p>
+      Building a platform where meaningful stories
+      can reach and inspire people.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-heading">
+    <h2>Contact EmConShortDrama</h2>
+    <p>For questions and platform inquiries.</p>
+  </div>
+
+  <p>Email: barridoemil@gmail.com</p>
+
+  <a href="mailto:barridoemil@gmail.com?subject=EmConShortDrama%20Inquiry"
+     class="button">
+    Contact Us
+  </a>
+</section>
+
+</main>
+
+<footer>
+  © 2026 EmConShortDrama. All Rights Reserved.
+  <br>
+  Founded and Created by <span>Emelio Condalor</span>.
+  <br>
+  Independent Storytelling Platform.
+</footer>
+
+</body>
+</html>
