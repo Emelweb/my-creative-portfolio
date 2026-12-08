@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emelio Condalor | Professional Portfolio</title>
+<meta name="description" content="Professional portfolio of Emelio Condalor, freelance writer, graphic designer and virtual assistant.">
+<style>
+:root {
+  --navy:#14263f;
+  --blue:#24466b;
+  --gold:#c6a66a;
+  --light:#f5f7fa;
+  --text:#283447;
+  --muted:#697586;
+}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  line-height:1.7;
+  background:white;
+}
+a {text-decoration:none;color:inherit}
+header {
+  background:var(--navy);
+  color:white;
+  padding:18px 8%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.logo {font-size:20px;font-weight:bold;letter-spacing:1px}
+.logo span {color:var(--gold)}
+nav {display:flex;gap:22px;flex-wrap:wrap}
+nav a {font-size:13px;color:#e0e6ef}
+nav a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(120deg,#14263f,#294a70);
+  color:white;
+  min-height:510px;
+  display:flex;
+  align-items:center;
+  padding:80px 10%;
+}
+.hero-content {max-width:760px}
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:3px;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+}
+h1 {font-size:clamp(38px,6vw,65px);line-height:1.12;margin:18px 0}
+.hero h1 span {color:var(--gold)}
+.hero p {color:#dce4ef;max-width:620px;margin-bottom:28px}
+.button {
+  display:inline-block;
+  padding:12px 24px;
+  border-radius:4px;
+  font-weight:bold;
+  font-size:14px;
+  margin:5px 8px 5px 0;
+}
+.primary {background:var(--gold);color:#14263f}
+.outline {border:1px solid white;color:white}
+section {padding:75px 10%}
+.section-heading {margin-bottom:35px}
+.section-heading h2 {font-size:30px;color:var(--navy)}
+.section-heading p {color:var(--muted);font-size:14px}
+.line {width:55px;height:3px;background:var(--gold);margin:12px 0}
+.about {display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-card {
+  background:var(--light);
+  padding:30px;
+  border-left:4px solid var(--gold);
+}
+.about-card h3 {color:var(--navy);margin-bottom:12px}
+.about p {color:var(--muted);margin-bottom:14px}
+.skills {background:var(--light)}
+.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card {
+  background:white;
+  padding:25px;
+  border:1px solid #e7ebf0;
+  border-radius:7px;
+  transition:.2s;
+}
+.card:hover {transform:translateY(-4px);box-shadow:0 8px 25px #14263f12}
+.card h3 {color:var(--navy);font-size:18px;margin:10px 0}
+.card p {color:var(--muted);font-size:14px}
+.symbol {font-size:27px;color:var(--gold)}
+.tags {display:flex;flex-wrap:wrap;gap:10px}
+.tag {
+  background:#eaf0f6;
+  color:var(--navy);
+  padding:9px 15px;
+  font-size:13px;
+  border-radius:4px;
+}
+.projects {background:var(--light)}
+.project-label {
+  font-size:10px;
+  color:#8b682d;
+  background:#f5eddf;
+  padding:5px 9px;
+  display:inline-block;
+  margin-bottom:12px;
+  font-weight:bold;
+  letter-spacing:1px;
+}
+.project-card {display:flex;flex-direction:column}
+.project-card .button {margin-top:15px;align-self:flex-start}
+.certificates {display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.certificate {
+  padding:25px;
+  border:1px solid #e7ebf0;
+  border-radius:6px;
+}
+.certificate h3 {color:var(--navy);margin:10px 0}
+.goal {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+}
+.goal p {max-width:700px;margin:15px auto;color:#dce4ef}
+.contact {background:var(--light)}
+.contact-box {
+  background:white;
+  border-radius:7px;
+  padding:35px;
+  max-width:700px;
+  border:1px solid #e7ebf0;
+}
+.contact-box p {margin:10px 0;color:var(--muted)}
+.contact-link {color:var(--blue);font-weight:bold}
+footer {
+  background:#0e1c30;
+  color:#dce4ef;
+  padding:25px 10%;
+  text-align:center;
+  font-size:13px;
+}
+footer span {color:var(--gold)}
+@media(max-width:750px) {
+  header {flex-direction:column;gap:12px}
+  nav {justify-content:center;gap:12px}
+  .about,.grid,.certificates {grid-template-columns:1fr}
+  section {padding:55px 7%}
+  .hero {padding:65px 7%}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">EMELIO<span>.</span></div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">Welcome to my professional portfolio</div>
+    <h1>Hello, I'm <span>Emelio Condalor.</span></h1>
+    <h3>Writer | Graphic Designer | Virtual Assistant</h3>
+    <p>
+      A dedicated and versatile freelancer passionate about
+      writing, creative design, digital productivity, and
+      providing reliable virtual assistance.
+    </p>
+    <a href="#projects" class="button primary">Explore My Work</a>
+    <a href="#contact" class="button outline">Contact Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-heading">
+    <h2>About Me</h2>
+    <div class="line"></div>
+    <p>Get to know me and my professional background.</p>
+  </div>
+  <div class="about">
+    <div>
+      <h3>Professional Introduction</h3>
+      <p>
+        I am Emelio Condalor, a Senior High School graduate
+        with an interest in digital services, creative
+        communication, and professional development.
+      </p>
+      <p>
+        I have skills in writing, computer applications,
+        graphic design, and virtual assistance. I am familiar
+        with Canva and Google Workspace and value clear
+        communication, organization, and quality work.
+      </p>
+      <p>
+        My goal is to continuously develop my abilities,
+        gain valuable freelance experience, and provide
+        dependable digital support to clients.
+      </p>
+    </div>
+    <div class="about-card">
+      <h3>Personal Information</h3>
+      <p><strong>Name:</strong> Emelio Condalor</p>
+      <p><strong>Education:</strong> Senior High School Graduate</p>
+      <p><strong>Location:</strong> Philippines</p>
+      <p><strong>Profession:</strong> Freelancer</p>
+      <p><strong>Specialization:</strong> Writing, Design & VA</p>
+      <p><strong>Languages:</strong> English and Korean studies</p>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div class="section-heading">
+    <h2>My Skills & Expertise</h2>
+    <div class="line"></div>
+    <p>Digital skills and professional capabilities.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <div class="symbol">✍</div>
+      <h3>Writing</h3>
+      <p>Content writing, written English, document preparation,
+      and professional written communication.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">▧</div>
+      <h3>Graphic Design</h3>
+      <p>Creative visual content, digital layouts,
+      promotional materials, and Canva designs.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">⌘</div>
+      <h3>Virtual Assistance</h3>
+      <p>Administrative support, digital organization,
+      and online task management.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">▣</div>
+      <h3>Computer Skills</h3>
+      <p>Computer operations, digital productivity,
+      and general computer applications.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">◎</div>
+      <h3>Client Communication</h3>
+      <p>Professional correspondence, clear messaging,
+      and client-focused communication.</p>
+    </div>
+    <div class="card">
+      <div class="symbol">G</div>
+      <h3>Google Workspace</h3>
+      <p>Productivity and document organization using
+      Google Docs, Sheets, and Slides.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-heading">
+    <h2>Tools I Use</h2>
+    <div class="line"></div>
+  </div>
+  <div class="tags">
+    <span class="tag">Canva</span>
+    <span class="tag">Google Docs</span>
+    <span class="tag">Google Sheets</span>
+    <span class="tag">Google Slides</span>
+    <span class="tag">Computer Applications</span>
+    <span class="tag">Digital Communication</span>
+  </div>
+</section>
+
+<section class="projects" id="projects">
+  <div class="section-heading">
+    <h2>My Portfolio Projects</h2>
+    <div class="line"></div>
+    <p>Demonstration projects showcasing my skills and capabilities.</p>
+  </div>
+  <div class="grid">
+    <div class="card project-card">
+      <span class="project-label">DEMONSTRATION PROJECT</span>
+      <div class="symbol">✍</div>
+      <h3>Professional Writing Sample</h3>
+      <p>
+        A sample business introduction and informational
+        article demonstrating written English, content
+        organization, and professional communication.
+      </p>
+      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Writing%20Sample%20Request">Request Sample</a>
+    </div>
+    <div class="card project-card">
+      <span class="project-label">DEMONSTRATION PROJECT</span>
+      <div class="symbol">▧</div>
+      <h3>Social Media Design Concept</h3>
+      <p>
+        A sample promotional campaign concept featuring
+        social media graphics, typography, and visual
+        communication created using Canva.
+      </p>
+      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Graphic%20Design%20Sample">Request Sample</a>
+    </div>
+    <div class="card project-card">
+      <span class="project-label">DEMONSTRATION PROJECT</span>
+      <div class="symbol">▦</div>
+      <h3>Virtual Assistant Task Organizer</h3>
+      <p>
+        A sample administrative workflow featuring a
+        task tracker, organized records, and a simple
+        Google Sheets productivity system.
+      </p>
+      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Virtual%20Assistant%20Sample">Request Sample</a>
+    </div>
+  </div>
+</section>
+
+<section id="certificates">
+  <div class="section-heading">
+    <h2>Certificates & Qualifications</h2>
+    <div class="line"></div>
+    <p>Professional learning and educational achievements.</p>
+  </div>
+  <div class="certificates">
+    <div class="certificate">
+      <div class="symbol">🏅</div>
+      <h3>Virtual Assistant Certificate</h3>
+      <p>Certificate in virtual assistance, as provided by the issuing organization.</p>
+      <p><small>Certificate image can be added here.</small></p>
+    </div>
+    <div class="certificate">
+      <div class="symbol">🌐</div>
+      <h3>Korean Language Certificate</h3>
+      <p>Language learning qualification and Korean language studies.</p>
+      <p><small>Certificate image can be added here.</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="goal">
+  <h2>My Professional Goals</h2>
+  <div class="line" style="margin:15px auto"></div>
+  <p>
+    I aim to become a reliable digital professional by
+    continuously improving my writing, design, computer,
+    and virtual assistance skills. I value professionalism,
+    adaptability, dedication, and lifelong learning.
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-heading">
+    <h2>Let's Work Together</h2>
+    <div class="line"></div>
+    <p>Have a project or professional opportunity? Let's connect.</p>
+  </div>
+  <div class="contact-box">
+    <h3>Emelio Condalor</h3>
+    <p>Writer | Graphic Designer | Virtual Assistant</p>
+    <p>Email: <a class="contact-link" href="mailto:barridoemil@gmail.com">barridoemil@gmail.com</a></p>
+    <p>Location: Philippines</p>
+    <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Professional%20Inquiry">
+      Send Me an Email
+    </a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>© 2026 <span>Emelio Condalor</span>. All Rights Reserved.</p>
+  <p>Professional Portfolio | Personal Website</p>
+</footer>
+
+</body>
+</html>
