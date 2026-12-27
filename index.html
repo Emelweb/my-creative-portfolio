@@ -1,538 +1,184 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emelio Condalor | Professional Portfolio</title>
-<meta name="description" content="Professional portfolio of Emelio Condalor, freelance writer, graphic designer and virtual assistant.">
+<title>Emelio Condalor | Professional Portfolio & Digital Journal</title>
+<meta name="description" content="EMELIO is the professional portfolio and digital journal of a freelance writer, graphic designer and virtual assistant, featuring writing, design and digital productivity articles.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#14263f">
+<link rel="canonical" href="https://emelweb.github.io/my-creative-portfolio/">
 <style>
-:root {
-  --navy:#14263f;
-  --blue:#24466b;
-  --gold:#c6a66a;
-  --light:#f5f7fa;
-  --text:#283447;
-  --muted:#697586;
-}
-* {box-sizing:border-box;margin:0;padding:0}
-html {scroll-behavior:smooth}
-body {
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--text);
-  line-height:1.7;
-  background:white;
-}
-a {text-decoration:none;color:inherit}
-header {
-  background:var(--navy);
-  color:white;
-  padding:18px 8%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  position:sticky;
-  top:0;
-  z-index:10;
-}
-.logo {font-size:20px;font-weight:bold;letter-spacing:1px}
-.logo span {color:var(--gold)}
-nav {display:flex;gap:22px;flex-wrap:wrap}
-nav a {font-size:13px;color:#e0e6ef}
-nav a:hover {color:var(--gold)}
-.hero {
-  background:linear-gradient(120deg,#14263f,#294a70);
-  color:white;
-  min-height:510px;
-  display:flex;
-  align-items:center;
-  padding:80px 10%;
-}
-.hero-content {max-width:760px}
-.eyebrow {
-  color:var(--gold);
-  letter-spacing:3px;
-  font-size:12px;
-  font-weight:bold;
-  text-transform:uppercase;
-}
-h1 {font-size:clamp(38px,6vw,65px);line-height:1.12;margin:18px 0}
-.hero h1 span {color:var(--gold)}
-.hero p {color:#dce4ef;max-width:620px;margin-bottom:28px}
-.button {
-  display:inline-block;
-  padding:12px 24px;
-  border-radius:4px;
-  font-weight:bold;
-  font-size:14px;
-  margin:5px 8px 5px 0;
-}
-.primary {background:var(--gold);color:#14263f}
-.outline {border:1px solid white;color:white}
-section {padding:75px 10%}
-.section-heading {margin-bottom:35px}
-.section-heading h2 {font-size:30px;color:var(--navy)}
-.section-heading p {color:var(--muted);font-size:14px}
-.line {width:55px;height:3px;background:var(--gold);margin:12px 0}
-.about {display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about-card {
-  background:var(--light);
-  padding:30px;
-  border-left:4px solid var(--gold);
-}
-.about-card h3 {color:var(--navy);margin-bottom:12px}
-.about p {color:var(--muted);margin-bottom:14px}
-.skills {background:var(--light)}
-.grid {display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card {
-  background:white;
-  padding:25px;
-  border:1px solid #e7ebf0;
-  border-radius:7px;
-  transition:.2s;
-}
-.card:hover {transform:translateY(-4px);box-shadow:0 8px 25px #14263f12}
-.card h3 {color:var(--navy);font-size:18px;margin:10px 0}
-.card p {color:var(--muted);font-size:14px}
-.symbol {font-size:27px;color:var(--gold)}
-.tags {display:flex;flex-wrap:wrap;gap:10px}
-.tag {
-  background:#eaf0f6;
-  color:var(--navy);
-  padding:9px 15px;
-  font-size:13px;
-  border-radius:4px;
-}
-.projects {background:var(--light)}
-.project-label {
-  font-size:10px;
-  color:#8b682d;
-  background:#f5eddf;
-  padding:5px 9px;
-  display:inline-block;
-  margin-bottom:12px;
-  font-weight:bold;
-  letter-spacing:1px;
-}
-.project-card {display:flex;flex-direction:column}
-.project-card .button {margin-top:15px;align-self:flex-start}
-.certificates {display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.certificate {
-  padding:25px;
-  border:1px solid #e7ebf0;
-  border-radius:6px;
-}
-.certificate-image {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-  border-radius: 6px;
-  display: block;
-}
-
-.certificate h3 {color:var(--navy);margin:10px 0}
-.goal {
-  background:var(--navy);
-  color:white;
-  text-align:center;
-}
-.goal p {max-width:700px;margin:15px auto;color:#dce4ef}
-.contact {background:var(--light)}
-.contact-box {
-  background:white;
-  border-radius:7px;
-  padding:35px;
-  max-width:700px;
-  border:1px solid #e7ebf0;
-}
-.contact-box p {margin:10px 0;color:var(--muted)}
-.contact-link {color:var(--blue);font-weight:bold}
-footer {
-  background:#0e1c30;
-  color:#dce4ef;
-  padding:25px 10%;
-  text-align:center;
-  font-size:13px;
-}
-footer span {color:var(--gold)}
-@media(max-width:750px) {
-  header {flex-direction:column;gap:12px}
-  nav {justify-content:center;gap:12px}
-  .about,.grid,.certificates {grid-template-columns:1fr}
-  section {padding:55px 7%}
-  .hero {padding:65px 7%}
-}
-  .about-image {
-  width: 250px;
-  height: 200px;
-  object-fit: cover;
-  border-radius: 12px;
-  display: block;
-  margin: 20px auto;
-}
-
-</style>
+:root{--navy:#14263f;--blue:#24466b;--gold:#c6a66a;--light:#f5f7fa;--text:#283447;--muted:#697586}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);line-height:1.7;background:#fff}
+a{text-decoration:none;color:inherit}
+header{background:var(--navy);color:#fff;padding:18px 8%;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:10}
+.logo{font-size:20px;font-weight:bold;letter-spacing:1px}.logo span{color:var(--gold)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{font-size:13px;color:#e0e6ef}nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#14263f,#294a70);color:#fff;min-height:480px;display:flex;align-items:center;padding:75px 10%}
+.hero-content{max-width:760px}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:bold;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,65px);line-height:1.12;margin:18px 0}.hero h1 span{color:var(--gold)}
+.hero p{color:#dce4ef;max-width:620px;margin-bottom:28px}
+.button{display:inline-block;padding:12px 24px;border-radius:4px;font-weight:bold;font-size:14px;margin:5px 8px 5px 0}
+.primary{background:var(--gold);color:#14263f}.outline{border:1px solid #fff;color:#fff}
+section{padding:70px 10%}.section-heading{margin-bottom:32px}.section-heading h2{font-size:30px;color:var(--navy)}
+.section-heading p{color:var(--muted);font-size:14px}.line{width:55px;height:3px;background:var(--gold);margin:12px 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about-card{background:var(--light);padding:30px;border-left:4px solid var(--gold)}
+.about-card h3{color:var(--navy);margin-bottom:12px}.about p{color:var(--muted);margin-bottom:14px}
+.skills,.projects,.blog{background:var(--light)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;padding:25px;border:1px solid #e7ebf0;border-radius:7px;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 8px 25px #14263f12}
+.card h3{color:var(--navy);font-size:18px;margin:10px 0}.card p{color:var(--muted);font-size:14px}
+.symbol{font-size:27px;color:var(--gold)}.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tag{background:#eaf0f6;color:var(--navy);padding:9px 15px;font-size:13px;border-radius:4px}
+.project-label{font-size:10px;color:#8b682d;background:#f5eddf;padding:5px 9px;display:inline-block;margin-bottom:12px;font-weight:bold;letter-spacing:1px}
+.project-card{display:flex;flex-direction:column}.project-card .button{margin-top:15px;align-self:flex-start}
+.certificates{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.certificate{padding:25px;border:1px solid #e7ebf0;border-radius:6px;margin-bottom:18px}
+.certificate-image{width:100%;height:220px;object-fit:contain;border-radius:6px;display:block}
+.certificate h3{color:var(--navy);margin:10px 0}
+.about-image{width:250px;height:200px;object-fit:cover;border-radius:12px;display:block;margin:20px auto}
+.goal{background:var(--navy);color:#fff;text-align:center}.goal p{max-width:700px;margin:15px auto;color:#dce4ef}
+.contact{background:var(--light)}.contact-box{background:#fff;border-radius:7px;padding:35px;max-width:700px;border:1px solid #e7ebf0}
+.contact-box p{margin:10px 0;color:var(--muted)}.contact-link{color:var(--blue);font-weight:bold}
+.blog-card{display:flex;flex-direction:column;gap:8px}.blog-meta{font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#8b682d;font-weight:bold}
+.blog-card details{margin-top:10px;border-top:1px solid #e7ebf0;padding-top:12px}
+.blog-card summary{cursor:pointer;color:var(--blue);font-weight:bold;font-size:14px}
+.blog-card details p{margin:10px 0}.blog-note{font-size:13px;color:var(--muted);margin-top:20px}
+footer{background:#0e1c30;color:#dce4ef;padding:25px 10%;text-align:center;font-size:13px}footer span{color:var(--gold)}
+@media(max-width:750px){header{flex-direction:column;gap:12px}nav{justify-content:center;gap:12px}.about,.grid,.certificates{grid-template-columns:1fr}section{padding:52px 7%}.hero{padding:60px 7%}}
 </style>
 </head>
 <body>
-
 <header>
   <div class="logo">EMELIO<span>.</span></div>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-<a href="#certificates">Certificates</a>
-<a href="cover-letter.html">Cover Letter</a>
-<a href="#contact">Contact</a>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+    <a href="#projects">Projects</a><a href="#blog">Blog</a><a href="#certificates">Certificates</a>
+    <a href="cover-letter.html">Cover Letter</a><a href="#contact">Contact</a>
   </nav>
 </header>
-
 <main>
 <section class="hero" id="home">
   <div class="hero-content">
-    <div class="eyebrow">Welcome to my professional portfolio</div>
+    <div class="eyebrow">Professional Portfolio & Digital Journal</div>
     <h1>Hello, I'm <span>Emelio Condalor.</span></h1>
     <h3>Writer | Graphic Designer | Virtual Assistant</h3>
-    <p>
-      A dedicated and versatile freelancer passionate about
-      writing, creative design, digital productivity, and
-      providing reliable virtual assistance.
-    </p>
+    <p>A dedicated and versatile freelancer passionate about writing, creative design, digital productivity, and providing reliable virtual assistance.</p>
     <a href="#projects" class="button primary">Explore My Work</a>
     <a href="#contact" class="button outline">Contact Me</a>
   </div>
 </section>
 
 <section id="about">
-  <img src="file_00000000cf4c81faa663f7fa9284f5cb.png"
-     alt="Professional Workspace"
-     class="about-image">
-  <div class="section-heading">
-    <h2>About Me</h2>
-    <div class="line"></div>
-    <p>Get to know me and my professional background.</p>
-  </div>
+  <img src="file_00000000cf4c81faa663f7fa9284f5cb.png" alt="Professional workspace" class="about-image">
+  <div class="section-heading"><h2>About Me</h2><div class="line"></div><p>Get to know me and my professional background.</p></div>
   <div class="about">
     <div>
       <h3>Professional Introduction</h3>
-      <p>
-        I am Emelio Condalor, a Senior High School graduate
-        with an interest in digital services, creative
-        communication, and professional development.
-      </p>
-      <p>
-        I have skills in writing, computer applications,
-        graphic design, and virtual assistance. I am familiar
-        with Canva and Google Workspace and value clear
-        communication, organization, and quality work.
-      </p>
-      <p>
-        My goal is to continuously develop my abilities,
-        gain valuable freelance experience, and provide
-        dependable digital support to clients.
-      </p>
+      <p>I am Emelio Condalor, a Senior High School graduate with an interest in digital services, creative communication, and professional development.</p>
+      <p>I have skills in writing, computer applications, graphic design, and virtual assistance. I am familiar with Canva and Google Workspace and value clear communication, organization, and quality work.</p>
+      <p>My goal is to continuously develop my abilities, gain valuable freelance experience, and provide dependable digital support to clients.</p>
     </div>
     <div class="about-card">
       <h3>Personal Information</h3>
-      <p><strong>Name:</strong> Emelio Condalor</p>
-      <p><strong>Education:</strong> Senior High School Graduate</p>
-      <p><strong>Location:</strong> Philippines</p>
-      <p><strong>Profession:</strong> Freelancer</p>
-      <p><strong>Specialization:</strong> Writing, Design & VA</p>
-      <p><strong>Languages:</strong> English and Korean studies</p>
+      <p><strong>Name:</strong> Emelio Condalor</p><p><strong>Education:</strong> Senior High School Graduate</p>
+      <p><strong>Location:</strong> Philippines</p><p><strong>Profession:</strong> Freelancer</p>
+      <p><strong>Specialization:</strong> Writing, Design & VA</p><p><strong>Languages:</strong> English and Korean studies</p>
     </div>
   </div>
 </section>
 
 <section class="skills" id="skills">
-  <div class="section-heading">
-    <h2>My Skills & Expertise</h2>
-    <div class="line"></div>
-    <p>Digital skills and professional capabilities.</p>
-  </div>
+  <div class="section-heading"><h2>My Skills & Expertise</h2><div class="line"></div><p>Digital skills and professional capabilities.</p></div>
   <div class="grid">
-    <div class="card">
-      <div class="symbol">✍</div>
-      <h3>Writing</h3>
-      <p>Content writing, written English, document preparation,
-      and professional written communication.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">▧</div>
-      <h3>Graphic Design</h3>
-      <p>Creative visual content, digital layouts,
-      promotional materials, and Canva designs.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">⌘</div>
-      <h3>Virtual Assistance</h3>
-      <p>Administrative support, digital organization,
-      and online task management.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">▣</div>
-      <h3>Computer Skills</h3>
-      <p>Computer operations, digital productivity,
-      and general computer applications.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">◎</div>
-      <h3>Client Communication</h3>
-      <p>Professional correspondence, clear messaging,
-      and client-focused communication.</p>
-    </div>
-    <div class="card">
-      <div class="symbol">G</div>
-      <h3>Google Workspace</h3>
-      <p>Productivity and document organization using
-      Google Docs, Sheets, and Slides.</p>
-    </div>
+    <div class="card"><div class="symbol">✍</div><h3>Writing</h3><p>Content writing, written English, document preparation, and professional written communication.</p></div>
+    <div class="card"><div class="symbol">▧</div><h3>Graphic Design</h3><p>Creative visual content, digital layouts, promotional materials, and Canva designs.</p></div>
+    <div class="card"><div class="symbol">⌘</div><h3>Virtual Assistance</h3><p>Administrative support, digital organization, and online task management.</p></div>
+    <div class="card"><div class="symbol">▣</div><h3>Computer Skills</h3><p>Computer operations, digital productivity, and general computer applications.</p></div>
+    <div class="card"><div class="symbol">◎</div><h3>Client Communication</h3><p>Professional correspondence, clear messaging, and client-focused communication.</p></div>
+    <div class="card"><div class="symbol">G</div><h3>Google Workspace</h3><p>Productivity and document organization using Google Docs, Sheets, and Slides.</p></div>
   </div>
 </section>
 
 <section>
-  <div class="section-heading">
-    <h2>Tools I Use</h2>
-    <div class="line"></div>
-  </div>
-  <div class="tags">
-    <span class="tag">Canva</span>
-    <span class="tag">Google Docs</span>
-    <span class="tag">Google Sheets</span>
-    <span class="tag">Google Slides</span>
-    <span class="tag">Computer Applications</span>
-    <span class="tag">Digital Communication</span>
-  </div>
+  <div class="section-heading"><h2>Tools I Use</h2><div class="line"></div></div>
+  <div class="tags"><span class="tag">Canva</span><span class="tag">Google Docs</span><span class="tag">Google Sheets</span><span class="tag">Google Slides</span><span class="tag">Computer Applications</span><span class="tag">Digital Communication</span></div>
 </section>
 
 <section class="projects" id="projects">
-  <div class="section-heading">
-    <h2>My Portfolio Projects</h2>
-    <div class="line"></div>
-    <p>Demonstration projects showcasing my skills and capabilities.</p>
-  </div>
+  <div class="section-heading"><h2>My Portfolio Projects</h2><div class="line"></div><p>Demonstration projects showcasing my skills and capabilities.</p></div>
   <div class="grid">
-    <div class="card project-card">
-      <span class="project-label">DEMONSTRATION PROJECT</span>
-      <div class="symbol">✍</div>
-      <h3>Professional Writing Sample</h3>
-      <p>
-        A sample business introduction and informational
-        article demonstrating written English, content
-        organization, and professional communication.
-      </p>
-      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Writing%20Sample%20Request">Request Sample</a>
-    </div>
-    <div class="card project-card">
-      <span class="project-label">DEMONSTRATION PROJECT</span>
-      <div class="symbol">▧</div>
-      <h3>Social Media Design Concept</h3>
-      <p>
-        A sample promotional campaign concept featuring
-        social media graphics, typography, and visual
-        communication created using Canva.
-      </p>
-      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Graphic%20Design%20Sample">Request Sample</a>
-    </div>
-    <div class="card project-card">
-      <span class="project-label">DEMONSTRATION PROJECT</span>
-      <div class="symbol">▦</div>
-      <h3>Virtual Assistant Task Organizer</h3>
-      <p>
-        A sample administrative workflow featuring a
-        task tracker, organized records, and a simple
-        Google Sheets productivity system.
-      </p>
-      <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Virtual%20Assistant%20Sample">Request Sample</a>
-    </div>
+    <div class="card project-card"><span class="project-label">DEMONSTRATION PROJECT</span><div class="symbol">✍</div><h3>Professional Writing Sample</h3><p>A sample business introduction and informational article demonstrating written English, content organization, and professional communication.</p><a class="button primary" href="mailto:barridoemil@gmail.com?subject=Writing%20Sample%20Request">Request Sample</a></div>
+    <div class="card project-card"><span class="project-label">DEMONSTRATION PROJECT</span><div class="symbol">▧</div><h3>Social Media Design Concept</h3><p>A sample promotional campaign concept featuring social media graphics, typography, and visual communication created using Canva.</p><a class="button primary" href="mailto:barridoemil@gmail.com?subject=Graphic%20Design%20Sample">Request Sample</a></div>
+    <div class="card project-card"><span class="project-label">DEMONSTRATION PROJECT</span><div class="symbol">▦</div><h3>Virtual Assistant Task Organizer</h3><p>A sample administrative workflow featuring a task tracker, organized records, and a simple Google Sheets productivity system.</p><a class="button primary" href="mailto:barridoemil@gmail.com?subject=Virtual%20Assistant%20Sample">Request Sample</a></div>
   </div>
 </section>
-
 
 <section id="work-samples">
-  <div class="section-heading">
-    <h2>My Work Samples</h2>
-    <div class="line"></div>
-    <p>Creative projects showcasing my skills and abilities.</p>
-  </div>
-
-  <div class="certificate">
-    <img src="dreambrew-sample.png"
-         alt="DreamBrew Coffee Graphic Design Sample"
-         class="certificate-image">
-
-    <h3>DreamBrew Coffee Advertisement</h3>
-    <p>Practice Sample – Graphic Design</p>
-  </div>
-
-  <div class="certificate">
-    <h3>NORTHMEN – Daily Facial Cleanser</h3>
-    <p><strong>Practice Sample – Product Description</strong></p>
-
-    <p>
-      Keep your daily skincare routine simple with NORTHMEN Daily Facial Cleanser.
-      Designed for everyday use, this gentle cleanser helps remove dirt and excess
-      oil, leaving your face feeling clean and refreshed.
-    </p>
-
-    <p><strong>Key Features:</strong></p>
-    <ul>
-      <li>Gentle daily facial cleanser</li>
-      <li>Helps remove dirt and excess oil</li>
-      <li>Leaves skin feeling fresh and clean</li>
-      <li>Convenient for everyday grooming</li>
-    </ul>
-
-    <p><strong>Tagline:</strong> Stay Fresh. Stay Confident.</p>
-  </div>
-<div class="certificate">
-  <h3>NORTHMEN – Social Media Promotional Post</h3>
-  <p><strong>Practice Sample – Social Media Content Writing</strong></p>
-
-  <p><strong>Stay Fresh. Stay Confident.</strong></p>
-
-  <p>Your daily routine deserves a fresh start.</p>
-
-  <p>
-    Keep your grooming routine simple with NORTHMEN Daily Facial Cleanser.
-    Designed for everyday use, it helps remove dirt and excess oil while
-    leaving your skin feeling clean and refreshed.
-  </p>
-
-  <p>Make freshness part of your everyday routine.</p>
-
-  <p>#NORTHMEN #MensGrooming #DailyFreshness</p>
-</div>
+  <div class="section-heading"><h2>My Work Samples</h2><div class="line"></div><p>Creative projects showcasing my skills and abilities.</p></div>
+  <div class="certificate"><img src="dreambrew-sample.png" alt="DreamBrew Coffee graphic design sample" class="certificate-image"><h3>DreamBrew Coffee Advertisement</h3><p>Practice Sample – Graphic Design</p></div>
+  <div class="certificate"><h3>NORTHMEN – Daily Facial Cleanser</h3><p><strong>Practice Sample – Product Description</strong></p><p>Keep your daily skincare routine simple with NORTHMEN Daily Facial Cleanser. Designed for everyday use, this gentle cleanser helps remove dirt and excess oil, leaving your face feeling clean and refreshed.</p><p><strong>Key Features:</strong></p><ul><li>Gentle daily facial cleanser</li><li>Helps remove dirt and excess oil</li><li>Leaves skin feeling fresh and clean</li><li>Convenient for everyday grooming</li></ul><p><strong>Tagline:</strong> Stay Fresh. Stay Confident.</p></div>
+  <div class="certificate"><h3>NORTHMEN – Social Media Promotional Post</h3><p><strong>Practice Sample – Social Media Content Writing</strong></p><p><strong>Stay Fresh. Stay Confident.</strong></p><p>Your daily routine deserves a fresh start.</p><p>Keep your grooming routine simple with NORTHMEN Daily Facial Cleanser. Designed for everyday use, it helps remove dirt and excess oil while leaving your skin feeling clean and refreshed.</p><p>Make freshness part of your everyday routine.</p><p>#NORTHMEN #MensGrooming #DailyFreshness</p></div>
 </section>
+
+<section class="blog" id="blog">
+  <div class="section-heading"><h2>EMELIO Digital Journal</h2><div class="line"></div><p>Practical articles about writing, design, and digital productivity.</p></div>
+  <div class="grid">
+    <article class="card blog-card">
+      <div class="blog-meta">Writing • 4 min read</div><h3>How to Write a Clear Product Description</h3>
+      <p>A useful product description explains what an item is, who it may help, and what details a buyer should know.</p>
+      <details><summary>Read article</summary>
+        <p>A clear product description helps readers understand a product before making a decision. Start with the product's correct name and explain its main purpose in plain language.</p>
+        <p>Next, describe only features that are confirmed by the product information. Use short paragraphs or bullet points so readers can scan important details quickly. Avoid unsupported promises, exaggerated claims, or benefits that the manufacturer has not confirmed.</p>
+        <p>Finish with practical information when available, such as size, material, compatibility, usage instructions, or care guidance. Before publishing, check spelling, remove repeated phrases, and make sure every statement is accurate.</p>
+      </details>
+    </article>
+    <article class="card blog-card">
+      <div class="blog-meta">Digital Skills • 3 min read</div><h3>Simple Ways to Organize Freelance Tasks</h3>
+      <p>A basic task system can make deadlines, priorities, and client updates easier to manage.</p>
+      <details><summary>Read article</summary>
+        <p>Freelance work often involves several small tasks with different deadlines. A simple tracker can help prevent important details from being forgotten.</p>
+        <p>Create columns for the task name, client, due date, priority, status, and next action. Update the status whenever work moves forward. Keep client instructions and reference links in one clearly labeled place.</p>
+        <p>At the start of each work session, review deadlines and choose the most important next task. At the end, update the tracker and send a progress message when the client needs one. A consistent routine is more useful than a complicated system that is difficult to maintain.</p>
+      </details>
+    </article>
+    <article class="card blog-card">
+      <div class="blog-meta">Graphic Design • 3 min read</div><h3>Designing Social Media Graphics That Are Easy to Read</h3>
+      <p>Good promotional graphics use a clear message, readable type, and a focused visual layout.</p>
+      <details><summary>Read article</summary>
+        <p>Social media graphics are often viewed on small phone screens, so the main message should be easy to notice. Choose one primary headline and avoid filling the design with too much text.</p>
+        <p>Use a small, consistent color palette and limit the number of fonts. Make sure text has enough contrast against its background. Keep important information away from the edges so it remains visible in different placements.</p>
+        <p>Before exporting, preview the design at phone size. Check spelling, alignment, image quality, and whether the call to action is clear. Always use images and brand assets that you have permission to use.</p>
+      </details>
+    </article>
+  </div>
+  <p class="blog-note">Articles on this page are introductory informational samples. New original articles can be added as the journal grows.</p>
+</section>
+
 <section id="certificates">
-  <div class="section-heading">
-    <h2>Certificates & Qualifications</h2>
-    <div class="line"></div>
-    <p>Professional learning and educational achievements.</p>
-  </div>
-
+  <div class="section-heading"><h2>Certificates & Qualifications</h2><div class="line"></div><p>Professional learning and educational achievements.</p></div>
   <div class="certificates">
-
-    <div class="certificate">
-      <img src="VA.jpg" alt="Virtual Assistant Certificate" class="certificate-image">
-      <h3>Virtual Assistant Certificate</h3>
-      <p>Certificate in virtual assistance.</p>
-    </div>
-
-    <div class="certificate">
-      <img src="KOREAN.jpg" alt="Korean Language Certificate" class="certificate-image">
-      <h3>Korean Language Certificate</h3>
-      <p>Language learning qualification.</p>
-    </div>
-
-    <div class="certificate">
-      <img src="Sales.jpg" alt="Sales Tools & Sales Process Certificate" class="certificate-image">
-      <h3>Sales Tools & Sales Process</h3>
-      <p>Training in sales tools and sales processes.</p>
-    </div>
-
+    <div class="certificate"><img src="VA.jpg" alt="Virtual Assistant Certificate" class="certificate-image"><h3>Virtual Assistant Certificate</h3><p>Certificate in virtual assistance.</p></div>
+    <div class="certificate"><img src="KOREAN.jpg" alt="Korean Language Certificate" class="certificate-image"><h3>Korean Language Certificate</h3><p>Language learning qualification.</p></div>
+    <div class="certificate"><img src="Sales.jpg" alt="Sales Tools and Sales Process Certificate" class="certificate-image"><h3>Sales Tools & Sales Process</h3><p>Training in sales tools and sales processes.</p></div>
   </div>
 </section>
 
-
-<section class="goal">
-  <h2>My Professional Goals</h2>
-  <div class="line" style="margin:15px auto"></div>
-  <p>
-    I aim to become a reliable digital professional by
-    continuously improving my writing, design, computer,
-    and virtual assistance skills. I value professionalism,
-    adaptability, dedication, and lifelong learning.
-  </p>
-</section>
+<section class="goal"><h2>My Professional Goals</h2><div class="line" style="margin:15px auto"></div><p>I aim to become a reliable digital professional by continuously improving my writing, design, computer, and virtual assistance skills. I value professionalism, adaptability, dedication, and lifelong learning.</p></section>
 
 <section class="contact" id="contact">
-  <div class="section-heading">
-    <h2>Let's Work Together</h2>
-    <div class="line"></div>
-    <p>Have a project or professional opportunity? Let's connect.</p>
-  </div>
-  <div class="contact-box">
-    <h3>Emelio Condalor</h3>
-    <p>Writer | Graphic Designer | Virtual Assistant</p>
-    <p>Email: <a class="contact-link" href="mailto:barridoemil@gmail.com">barridoemil@gmail.com</a></p>
-    <p>Location: Philippines</p>
-    <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Professional%20Inquiry">
-      Send Me an Email
-    </a>
-<a class="button primary" href="Emelio%20Condalor%20_%20Professional%20Portfolio.PDF" download>
-  Download Portfolio PDF
-</a>
+  <div class="section-heading"><h2>Let's Work Together</h2><div class="line"></div><p>Have a project or professional opportunity? Let's connect.</p></div>
+  <div class="contact-box"><h3>Emelio Condalor</h3><p>Writer | Graphic Designer | Virtual Assistant</p><p>Email: <a class="contact-link" href="mailto:barridoemil@gmail.com">barridoemil@gmail.com</a></p><p>Location: Philippines</p>
+    <a class="button primary" href="mailto:barridoemil@gmail.com?subject=Professional%20Inquiry">Send Me an Email</a>
+    <a class="button primary" href="Emelio%20Condalor%20_%20Professional%20Portfolio.PDF" download>Download Portfolio PDF</a>
   </div>
 </section>
-  
-<section class="projects" id="featured-projects">
-  <div class="section-heading">
-    <h2>My Featured Projects</h2>
-    <div class="line"></div>
-    <p>Selected projects showcasing my skills and creativity.</p>
-  </div>
-
-  <div class="grid">
-
-    <div class="card project-card">
-      <span class="project-label">WRITING</span>
-      <div class="symbol">✍</div>
-      <h3>Professional Writing Sample</h3>
-      <p>
-        Sample articles, business introductions,
-        and professional written content showcasing
-        my writing and communication skills.
-      </p>
-    </div>
-
-    <div class="card project-card">
-      <span class="project-label">GRAPHIC DESIGN</span>
-      <div class="symbol">🎨</div>
-      <h3>Graphic Design Concept</h3>
-      <p>
-        Creative promotional posters, social media
-        graphics, typography, and visual layouts
-        created using Canva.
-      </p>
-    </div>
-
-    <div class="card project-card">
-      <span class="project-label">VIRTUAL ASSISTANCE</span>
-      <div class="symbol">📊</div>
-      <h3>Virtual Assistant Task Organizer</h3>
-      <p>
-        A demonstration of task tracking,
-        spreadsheet management, scheduling,
-        and digital organization.
-      </p>
-    </div>
-
-    <div class="card project-card">
-      <span class="project-label">WEB DEVELOPMENT</span>
-      <div class="symbol">💻</div>
-      <h3>Personal Portfolio Website</h3>
-      <p>
-        A personal website developed using HTML
-        and CSS and published through GitHub Pages.
-      </p>
-      <a class="button primary"
-         href="https://emelweb.github.io/my-creative-portfolio/">
-         Visit Website
-      </a>
-    </div>
-
-  </div>
-</section>
-
 </main>
-
-<footer>
-  <p>© 2026 <span>Emelio Condalor</span>. All Rights Reserved.</p>
-  <p>Professional Portfolio | Personal Website</p>
-</footer>
-
+<footer><p>© 2026 <span>Emelio Condalor</span>. All Rights Reserved.</p><p>Professional Portfolio | Digital Journal</p></footer>
 </body>
 </html>
